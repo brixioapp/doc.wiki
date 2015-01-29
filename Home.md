@@ -22,6 +22,8 @@
 
 ---
 * [Project setup](https://github.com/brixioapp/doc/wiki/Project)
+  * [New project](https://github.com/brixioapp/doc/wiki/Project#new_project)
+  * [Project upload](https://github.com/brixioapp/doc/wiki/Project#project_upload)
 * [Editor layout](https://github.com/brixioapp/doc/wiki/Editor)
 * [Shortcuts](https://github.com/brixioapp/doc/wiki/Shortcuts)
 
