@@ -1,7 +1,12 @@
 ######[brix.io wiki](https://github.com/brixioapp/doc/wiki)
 * [Overview](https://github.com/brixioapp/doc/wiki/Overview)
 * [Bootstrap](https://github.com/brixioapp/doc/wiki/Bootstrap)
+
+---
 * [Panel](https://github.com/brixioapp/doc/wiki/Panel)
 * [Project setup](https://github.com/brixioapp/doc/wiki/Project)
 * [Editor layout](https://github.com/brixioapp/doc/wiki/Editor)
 * [Shortcuts](https://github.com/brixioapp/doc/wiki/Shortcuts)
+
+---
+* [Development 101](https://github.com/brixioapp/doc/wiki/Development-101)
