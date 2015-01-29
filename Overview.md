@@ -47,15 +47,15 @@ User familiarity with basic web concepts, including HTML and CSS.
 
 
 #Free registration
-Please register to sign up. 
+Please register to sign up.
+
 1. Supply your valid email address as login and new password for use with brix.io. 
-2. Click on “Try for free”. Your account has been created, we need to activate it.  
+2. Click on “Try for free”. Your account has been created, we need to activate it.
+
+![](http://...)
+
 3. Check your email. 
 4. Find and open message titled “Brix.io / New account”. 
 5. Click on “Activate account”.  
-
-
-   1. Your account has been successfully activated.  
-
-
-      1. Now you can login to brix.io and create your very first project.
+6. Your account has been successfully activated.  
+7. Now you can login to brix.io and create your very first project.
