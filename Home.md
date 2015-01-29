@@ -28,7 +28,7 @@
 * [Shortcuts](https://github.com/brixioapp/doc/wiki/Shortcuts)
 
 ---
-* [Development 101]()
-* [Common tasks]()
+* [Development 101](https://github.com/brixioapp/doc/wiki/Development-101)
+* Common tasks
 
 ---
