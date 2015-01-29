@@ -1,21 +1,21 @@
 **Brix.io** is a Bootstrap Builder that allows you to design, create and edit responsive user interface for websites and web or mobile apps.
 
-**Brix.io** - a cloud-based service for front-end developers, web developers and designers to create responsive websites and user interfaces based on Bootstrap framework. Brix.io helps you to make them better, faster and easier than ever before. All the projects can be mastered by you and your team. 
+**Brix.io** - a cloud-based service for front-end developers, web developers and designers to create responsive websites and user interfaces based on Bootstrap framework. Brix.io helps you to make them better, faster and easier than ever before. All the projects can be mastered by you and your team.
 
 ##Why brix.io
 * incorporates 200+ ready to use Bootstrap components
-* WYSIWYG 
+* WYSIWYG
 * delivers simple editing with drag & drop capability
 * easy deployment - just download your ready-to-deploy project
 * no installation - all you need is a web browser to get your work done
-* cloud based - secure and instant access to your projects from anywhere 
+* cloud based - secure and instant access to your projects from anywhere
 * no need to cope with Bootstrap docs
 
 ##Why Bootstrap
-* provides a clean and uniform solution to common interface tasks 
+* provides a clean and uniform solution to common interface tasks
 * well known front-end framework built with “mobile first” in mind
 * first class support for responsive design - looks great on all kinds of devices
-* allows all kinds of projects from prototypes to highly sophisticated designs 
+* allows all kinds of projects from prototypes to highly sophisticated designs
 
 ###First time user?
 * get started with brix.io basic templates
@@ -23,8 +23,8 @@
 * compose your page from brix.io sections gallery
 
 ###Advanced user?
-* brix.io produces well-formatted HTML, CSS & JS 
-* teamwork - concurrent edit and comments in real time 
+* brix.io produces well-formatted HTML, CSS & JS
+* teamwork - concurrent edit and comments in real time
 * create your own, reusable web bricks or page sections
 * share your web bricks between projects
 * .less support
@@ -41,19 +41,19 @@ User familiarity with basic web concepts, including HTML and CSS.
 
 ##Browser Support
 1. Before developing with brix.io make sure you have installed current version of any modern web browser. Brix.io works best on desktop version of Safari 7+, Chrome 31+, Firefox 31+, IE 9+
-2. Stable Internet connection is required 
+2. Stable Internet connection is required
 
 
 ##Free registration
 Please register to sign up.
 
-1. Supply your valid email address as login and new password for use with brix.io. 
+1. Supply your valid email address as login and new password for use with brix.io.
 2. Click on “Try for free”. Your account has been created, we need to activate it.
 
-![](http://brix.io/wiki/data/img/imagename.jpg)
+![](https://github.com/brixioapp/doc/blob/master/img/brix_010_signup.png)
 
-3. Check your email. 
-4. Find and open message titled “Brix.io / New account”. 
+3. Check your email.
+4. Find and open message titled “Brix.io / New account”.
 5. Click on “Activate account”.  
 6. Your account has been successfully activated.  
 7. Now you can login to brix.io and create your very first project.
