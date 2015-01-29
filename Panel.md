@@ -10,14 +10,14 @@ After successful login you are redirected to Panel.
 ---
 #####Panel
 brix.io Panel is a dashboard where you can manage:
-* [[projects|Projects]],
-* [[users|Users]] (contributors),
-* user [[profile|Profile]],
+* projects,
+* users (contributors),
+* user profile,
 * subscription plan and payments.
 
 ---
 #####Projects
-1. After signup and activating account you can create first project
+After signup and activating account you can create first project:
   * type in the project name
   * select blank page or one of basic themes
   * click “Create project” or “Create & go to project”  
@@ -46,7 +46,7 @@ If you want to add your existing project or template to brix.io, add all necessa
 In brix.io Panel you can see all your projects. Point mouse cursor over project thumbnail and click “Go to project” button.
 
 #####Delete project
-Delete operation is irreversible. Please make sure you really want to delete your project. If you may need it for later use, simply download your project to local disc drive before deleting.
+>Delete operation is irreversible. Please make sure you really want to delete your project. If you may need it for later use, simply download your project to local disc drive before deleting.
 
 
 To delete project and all its files, point mouse cursor over project thumbnail and click trash icon. If you confirm deletion, all project's data are lost and you are not able to restore it anymore.
@@ -89,23 +89,21 @@ You can switch your subscription plan once a month.
 
 All plans are subject to change. For current plans go to http://brix.io/pricing.html
 
+#####Payments
+This section allows you to verify your current plan, next charge date, billing info, payment method and payments history.
 
+---
 #####Support
 Place for customer feedback on brix.io - there you can find Knowlege Base, FAQ, Tutorials, Wiki howto, User forum etc...
 
-
+---
 #####Profile
    * To change avatar click “Upload image” and choose source of picture (file or webcam).
 Image file requires a minimum width of 300px. You can crop and zoom avatar picture right after upload.
 
-
   * Enter your name and surname - let your team know who do they work with.
   * Change password when necessary. Use strong passwords.
 
-
-#####Payments
-This section allows you to verify your current plan, next charge date, billing info, payment method and payments history.
-
-
+---
 #####Logout
 Immediately logs off the profile currently logged into birx.io
