@@ -1,3 +1,4 @@
+#brix.io
 **Brix.io** is a Bootstrap Builder that allows you to design, create and edit responsive user interface for websites and web or mobile apps.
 
 **Brix.io** - a cloud-based service for front-end developers, web developers and designers to create responsive websites and user interfaces based on Bootstrap framework. Brix.io helps you to make them better, faster and easier than ever before. All the projects can be mastered by you and your team.
@@ -34,17 +35,17 @@
 * customers need to customize your templates in safely manner
 * non-techie users? Brixio Bot to the rescue - just add simple xml file to point out all spots in the template, which require modification
 
-#Requirements
+##Requirements
 
-##Assumptions
+###Assumptions
 User familiarity with basic web concepts, including HTML and CSS.
 
-##Browser Support
+###Browser Support
 1. Before developing with brix.io make sure you have installed current version of any modern web browser. Brix.io works best on desktop version of Safari 7+, Chrome 31+, Firefox 31+, IE 9+
 2. Stable Internet connection is required
 
 
-##Free registration
+###Free registration
 Please register to sign up.
 
 1. Supply your valid email address as login and new password for use with brix.io.
