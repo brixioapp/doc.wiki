@@ -1,4 +1,4 @@
-#####New Project setup
+#####New Project
 
 Start brix.io, login, go to the Panel, click “+ Create New Project”. Enter whatever project name you like. Select template to start with.
 
