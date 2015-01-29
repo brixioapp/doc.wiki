@@ -1,4 +1,4 @@
-#####Editor layout overview
+######Editor layout overview
 
 Editor screen consists of following areas - top menu, left sidebar and document view.
 * **top menu** 
@@ -42,4 +42,24 @@ Editor screen consists of following areas - top menu, left sidebar and document 
    * **code editor** - text editor for code: html, css, less, js, xml and other text files (uses CodeMirror) 
       * html - full access to code editing for html screens
       * css, less - edit included style sheets files. If less file with the same name as css exists in the same directory, it is opened for editing instead of css file. Less file is automatically compiled to css with file save operation.
+
+**Design Mode** - html screen open in editor workspace
+* Click Select tool (arrow) and then click an element on screen. Now this element is selected, with icons on the right. (Comment, Duplicate, Remove, Insert text/html). Properties panel opens on sidebar.
+* Click Text tool or click twice to edit node content in text mode.
+
+**Code View** - html screen code open in text editor. Shortcuts: 
+* shift + tab: auto indent current line or selection
+* ctrl (cmd) + S: save current document (with linked css files)
+
+**Settings** - here you can set your preferences config settings for project. 
+* code editor background (light/dark)
+* show comments (yes/no)
+* show bootstrap bricks (yes/no)
+* show advanced options - (yes/no) - access to code editor
+* shared for preview (yes/no)
+* autosave (yes/no) - we recommend to keep autosave on
+* code formatting - for inline tags (a, img, span, strong, button)
+* action (create sections) - creates sections for brixio bot / customizer
+
+
 
