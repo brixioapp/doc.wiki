@@ -32,3 +32,12 @@
 * Common tasks
 
 ---
+* Web Bricks
+* Sections
+* Template customizer
+* Brixio Bot
+* Team Work
+* Download & Deploy
+* brix.io Template Customizer Platform
+
+---
