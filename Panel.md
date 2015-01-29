@@ -7,7 +7,7 @@
 
 After successful login you are redirected to Panel.
 
-[back to toc]()
+[toc](https://github.com/brixioapp/doc/wiki)
 
 ---
 #####Panel
@@ -16,6 +16,8 @@ brix.io Panel is a dashboard where you can manage:
 * users (contributors),
 * user profile,
 * subscription plan and payments.
+
+[toc](https://github.com/brixioapp/doc/wiki)
 
 ---
 #####Projects
@@ -63,6 +65,9 @@ Point mouse cursor over project thumbnail and click “Settings” icon. Now you
 
 
 Before you start adding co-workers to the project, you have to register them in your profile.
+
+[toc](https://github.com/brixioapp/doc/wiki)
+
 ___
 
 #####Users
@@ -79,6 +84,8 @@ To manage users click “Users” on panel top menu.
 
 New user receives an e-mail with your invitation to accept (and activation link to his brix.io account, if neccessary).
 
+[toc](https://github.com/brixioapp/doc/wiki)
+
 ---
 #####Subscription plans
 
@@ -94,9 +101,13 @@ All plans are subject to change. For current plans go to http://brix.io/pricing.
 #####Payments
 This section allows you to verify your current plan, next charge date, billing info, payment method and payments history.
 
+[toc](https://github.com/brixioapp/doc/wiki)
+
 ---
 #####Support
 Place for customer feedback on brix.io - there you can find Knowlege Base, FAQ, Tutorials, Wiki, howto, User forum, etc...
+
+[toc](https://github.com/brixioapp/doc/wiki)
 
 ---
 #####Profile
@@ -106,6 +117,10 @@ Image file requires a minimum width of 300px. You can crop and zoom avatar pictu
   * Enter your name and surname - let your team know who do they work with.
   * Change password when necessary. Use strong passwords.
 
+[toc](https://github.com/brixioapp/doc/wiki)
+
 ---
 #####Logout
 Immediately logs off the profile currently logged into [brix.io](http://brix.io)
+
+[toc](https://github.com/brixioapp/doc/wiki)
