@@ -7,6 +7,8 @@
 
 After successful login you are redirected to Panel.
 
+[back to toc]()
+
 ---
 #####Panel
 brix.io Panel is a dashboard where you can manage:
@@ -94,7 +96,7 @@ This section allows you to verify your current plan, next charge date, billing i
 
 ---
 #####Support
-Place for customer feedback on brix.io - there you can find Knowlege Base, FAQ, Tutorials, Wiki howto, User forum etc...
+Place for customer feedback on brix.io - there you can find Knowlege Base, FAQ, Tutorials, Wiki, howto, User forum, etc...
 
 ---
 #####Profile
@@ -106,4 +108,4 @@ Image file requires a minimum width of 300px. You can crop and zoom avatar pictu
 
 ---
 #####Logout
-Immediately logs off the profile currently logged into birx.io
+Immediately logs off the profile currently logged into [brix.io](http://brix.io)
