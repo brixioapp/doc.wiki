@@ -54,6 +54,8 @@ Please register to sign up.
 
 3. Check your email.
 4. Find and open message titled “Brix.io / New account”.
-5. Click on “Activate account”.  
-6. Your account has been successfully activated.  
+5. Click on “Activate account”.
+![](https://github.com/brixioapp/doc/blob/master/img/brix_020_activation.png)
+6. Your account has been successfully activated.
+![](https://github.com/brixioapp/doc/blob/master/img/brix_030_login.png)  
 7. Now you can login to brix.io and create your very first project.
