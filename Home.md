@@ -7,6 +7,7 @@
 * [Bootstrap](https://github.com/brixioapp/doc/wiki/Bootstrap)
   * [Considerations](https://github.com/brixioapp/doc/wiki/Bootstrap#bootstrap-considerations)
   * [Grid](https://github.com/brixioapp/doc/wiki/Bootstrap#bootstrap-fluid-grid-system)
+* [What is a brick](https://github.com/brixioapp/doc/wiki/Bootstrap#what-is-a-brick)
 
 ---
 * [Panel](https://github.com/brixioapp/doc/wiki/Panel)
