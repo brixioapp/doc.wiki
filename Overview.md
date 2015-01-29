@@ -46,7 +46,7 @@ User familiarity with basic web concepts, including HTML and CSS.
 2. Stable Internet connection is required 
 
 
-#Free registration
+##Free registration
 Please register to sign up.
 
 1. Supply your valid email address as login and new password for use with brix.io. 
