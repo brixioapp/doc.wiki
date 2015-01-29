@@ -5,6 +5,8 @@
 ####TOC
 * [Overview](https://github.com/brixioapp/doc/wiki/Overview)
 * [Bootstrap](https://github.com/brixioapp/doc/wiki/Bootstrap)
+  * [Considerations](https://github.com/brixioapp/doc/wiki/Bootstrap#bootstrap-considerations)
+  * [Grid](https://github.com/brixioapp/doc/wiki/Bootstrap#bootstrap-fluid-grid-system)
 
 ---
 * [Panel](https://github.com/brixioapp/doc/wiki/Panel)
