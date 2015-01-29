@@ -5,7 +5,7 @@
 ####TOC
 * [Overview](https://github.com/brixioapp/doc/wiki/Overview)
 * [Panel](https://github.com/brixioapp/doc/wiki/Panel)
-  * [Projects](https://github.com/brixioapp/doc/wiki/Panel-projects)
+  * [Projects](https://github.com/brixioapp/doc/wiki/Panel#projects)
   * [Users](https://github.com/brixioapp/doc/wiki/Panel-users)
   * [Subscription](https://github.com/brixioapp/doc/wiki/Panel-plans)
   * [Profile](https://github.com/brixioapp/doc/wiki/Panel-profile)
