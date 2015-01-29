@@ -58,8 +58,9 @@ Please register to sign up.
 
 ![](https://github.com/brixioapp/doc/blob/master/img/brix_020_activation.png)
 
-6. Your account has been successfully activated.
+Your account has been successfully activated.
 
 ![](https://github.com/brixioapp/doc/blob/master/img/brix_030_login.png)  
 
-7. Now you can login to brix.io and create your very first project.
+###Welcome aboard!
+Now you can login to brix.io and create your very first project.
