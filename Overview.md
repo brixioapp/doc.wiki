@@ -1,7 +1,7 @@
 #brix.io
 **Brix.io** is a Bootstrap Builder that allows you to design, create and edit responsive user interface for websites and web or mobile apps.
 
-**Brix.io** - a cloud-based service for front-end developers, web developers and designers to create responsive websites and user interfaces based on Bootstrap framework. Brix.io helps you to make them better, faster and easier than ever before. All the projects can be mastered by you and your team.
+_**Brix.io** - a cloud-based service for front-end developers, web developers and designers to create responsive websites and user interfaces based on Bootstrap framework. Brix.io helps you to make them better, faster and easier than ever before. All the projects can be mastered by you and your team._
 
 ##Why brix.io
 * incorporates 200+ ready to use Bootstrap components
@@ -51,17 +51,17 @@ Please register to sign up.
 1. Supply your valid email address as login and new password for use with brix.io.
 2. Click on “Try for free”. Your account has been created, we need to activate it.
 
-![](https://github.com/brixioapp/doc/blob/master/img/brix_010_signup.png)
+![brix.io signup](https://github.com/brixioapp/doc/blob/master/img/brix_010_signup.png)
 
 3. Check your email.
 4. Find and open message titled “Brix.io / New account”.
 5. Click on “Activate account”.
 
-![](https://github.com/brixioapp/doc/blob/master/img/brix_020_activation.png)
+![brix.io activation](https://github.com/brixioapp/doc/blob/master/img/brix_020_activation.png)
 
 Your account has been successfully activated.
 
-![](https://github.com/brixioapp/doc/blob/master/img/brix_030_login.png)  
+![brix.io login](https://github.com/brixioapp/doc/blob/master/img/brix_030_login.png)  
 
 ###Welcome aboard!
 Now you can login to brix.io and create your very first project.
