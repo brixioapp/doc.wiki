@@ -1,4 +1,4 @@
-#brix.io
+#[brix.io](http://brix.io/)
 **Brix.io** is a Bootstrap Builder that allows you to design, create and edit responsive user interface for websites and web or mobile apps.
 
 _**Brix.io** - a cloud-based service for front-end developers, web developers and designers to create responsive websites and user interfaces based on Bootstrap framework. Brix.io helps you to make them better, faster and easier than ever before. All the projects can be mastered by you and your team._
