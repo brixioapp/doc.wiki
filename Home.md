@@ -30,14 +30,10 @@
 ---
 * [Development 101](https://github.com/brixioapp/doc/wiki/Development-101)
 * Common tasks
-
----
-* Web Bricks
-* Sections
-* Template customizer
-* Brixio Bot
+* Web Bricks, Sections
 * Team Work
 * Download & Deploy
-* brix.io Template Customizer Platform
 
 ---
+* Brixio Bot
+* brix.io Template Customizer Platform

@@ -10,8 +10,8 @@ To create Bootstrap based websites you need to follow some basic rules:
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <meta charset="utf-8"> 
-        <meta name="viewport" content="width=device-width, initial-scale=1"> 
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
     </head>
 </html>
 ````
@@ -36,15 +36,17 @@ Bootstrap grid system it is the way to create responsive layout that appropriate
 * Always use a row inside a container
 * Row provides a place for horizontal groups of columns
 * Acts as a wrapper while all the columns float left
-* Only columns may be immediate children of rows
+* Only columns can be immediate children of rows
 
 ######column
 * Always use a column inside a row
-* Column padding gives your content the space it needs 
+* Column padding gives your content the space it needs
 
 It is possible to nest grids - you can make new grids inside of a column which acts as container. You add rows right inside outer columns (a column acts like a container).
 
-You can also add an offset to the column. It is a left margin applied to a column to push it over.
+You can add an offset to the column. It is a left margin applied to a column to move it to the right.
+
+Set push and pull modifier classes to add positioning to the columns.
 
 <sub>See also:</sub>
 * <sub>http://getbootstrap.com/css/#grid</sub>
