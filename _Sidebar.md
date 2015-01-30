@@ -6,3 +6,7 @@
 * [Editor layout](https://github.com/brixioapp/doc/wiki/Editor)
 * [Shortcuts](https://github.com/brixioapp/doc/wiki/Shortcuts)
 * [Development 101](https://github.com/brixioapp/doc/wiki/Development-101)
+
+
+***
+* [FAQ](https://github.com/brixioapp/doc/wiki/faq)
