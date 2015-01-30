@@ -56,7 +56,7 @@ Click on any element on the page to select it. Blue border shows up, to indicate
 * remove
 * insert text
 
-![action icons]()
+[action icons]
 
 ###### Move element
 Click on the element and drag it to new position. While dragging over another element, two blue areas shows up - before and after. To settle its new position, drop it before, after or inside that element.
@@ -64,8 +64,10 @@ Click on the element and drag it to new position. While dragging over another el
 ---
 ######Outline view, Handle mode
 
-Outline view displays frames and additional space around all bricks on screen. This way you are getting a handle to select an element which is invisible by default or hard to grab.
+For use with elements invisible by default or hard to grab.
+* Outline view displays frames and additional space around all bricks on screen. 
+* In Handle mode you are getting a handle to select an element.
 
-![outline view]()
+[outline view]
 
 ---
