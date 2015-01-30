@@ -3,6 +3,9 @@
 Feel free to start exploring editor capabilities. It is easy as drag & drop can be. Let’s create simple html screen from scratch. 
 
 ######_Hello world_ walkthrough 
+
+_With this tutorial you will learn how to add elements to the page._
+
 When you begin with plain vanilla blank html screen, you get predefined, bootstrap ready html file with empty \<body\>. Editor starts in design mode by default.
 * Select Bricks on left sidebar scroll down, click on **container** tool under _grid_ group. 
 * Drag **container** tool to workspace. When you hover over body area in workspace, mouse pointer displays + (plus sign), outline of body turns red and body label shows up. Now you can drop **container** into body of the document. 
