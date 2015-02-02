@@ -1,5 +1,3 @@
-##Requirements
-
 ###Assumptions
 User familiarity with basic web concepts, including HTML and CSS.
 
