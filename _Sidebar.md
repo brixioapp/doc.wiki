@@ -1,5 +1,6 @@
 ######[brix.io wiki](https://github.com/brixioapp/doc/wiki)
 * [Overview](https://github.com/brixioapp/doc/wiki/Overview)
+* [Requirements](https://github.com/brixioapp/doc/wiki/Requirements)
 * [Bootstrap](https://github.com/brixioapp/doc/wiki/Bootstrap)
 * [Panel](https://github.com/brixioapp/doc/wiki/Panel)
 * [Project setup](https://github.com/brixioapp/doc/wiki/Project)
