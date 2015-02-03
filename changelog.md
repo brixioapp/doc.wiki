@@ -1,3 +1,14 @@
+1.8
+* api improvements
+* customizer
+* profile improvements
+* system settings
+* bricks on demand
+* trial
+* drag&drop bug fixes
+* templates
+
+
 1.7
 * CSS styling
 * better Brixio Bot
