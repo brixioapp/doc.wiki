@@ -37,4 +37,4 @@
 
 ---
 * Brixio Bot
-* brix.io Template Customizer Platform
+* brix.io customizer
