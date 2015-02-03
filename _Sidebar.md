@@ -12,3 +12,4 @@
 ***
 * [FAQ](https://github.com/brixioapp/doc/wiki/faq)
 * [tl;dr](https://github.com/brixioapp/doc/wiki/tl;dr-tutorial)
+* [changelog](https://github.com/brixioapp/doc/wiki/changelog)
