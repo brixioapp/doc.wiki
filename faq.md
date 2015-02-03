@@ -11,6 +11,9 @@ Yes, just add your bricks to the project (saved in .dat and xml file).
 ######Css file change.
 Check for same-name.less file. Brix compile less files and overwrite same-name.css files (in the same directory).
 
+######Brick and CSS
+https://github.com/brixioapp/doc/wiki/Brick-and-CSS
+
 ######How to save html section inside project?
 Select html element, click Add to My Bricks and then Add to Project.
 
