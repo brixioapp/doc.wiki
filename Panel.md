@@ -72,7 +72,7 @@ ___
 
 #####Users
 
-User is someone with access to one or more of your projects. You can set “contributor” or ”commentator” privileges to your coworking users.
+User is someone with access to one or more of your projects. You can set “contributor” or ”commentator” privileges to your co-working users.
   * Contributor has full access to all files in selected project
   * Commentator can comment only
   * None of them can rename or delete your project
