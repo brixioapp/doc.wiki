@@ -42,7 +42,7 @@ Bootstrap grid system it is the way to create responsive layout that appropriate
 * Always use a column inside a row
 * Column padding gives your content the space it needs
 
-It is possible to nest grids - you can make new grids inside of a column which acts as container. You add rows right inside outer columns (a column acts like a container).
+It is possible to nest grids - you can make new grids inside of a column, just add rows right inside outer columns (a column acts like a container).
 
 You can add an offset to the column. It is a left margin applied to a column to move it to the right.
 
