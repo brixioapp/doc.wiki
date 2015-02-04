@@ -31,7 +31,7 @@ inside \<HEAD\>. Now, reload document (click again Screens/file_name). Brix will
 ######Less compiler
 Brix compile less file while saving and save generated css file in the sa﻿me directory.
 
-﻿######:) mbcode_id
+######﻿mbcode_id 
 Mbcode_id bind a brick with comments. You can move html element with existing mbcode_id to another file (but the same project).
 Mbcode are automatically removed during Download (export)...
 
