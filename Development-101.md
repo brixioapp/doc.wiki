@@ -56,11 +56,12 @@ Click on any element on the page to select it. Blue border shows up, to indicate
 * remove
 * insert text
 
-[action icons]
+![action icons](https://github.com/brixioapp/doc/blob/master/img/brix_tut_07.gif)
 
 ###### Move element
 Click on the element and drag it to new position. While dragging over another element, two blue areas shows up - before and after. To settle its new position, drop it before, after or inside that element.
 
+![move element](https://github.com/brixioapp/doc/blob/master/img/brix_tut_08.gif)
 ---
 ######Outline view, Handle mode
 
@@ -68,6 +69,7 @@ For use with elements invisible by default or hard to grab.
 * Outline view displays frames and additional space around all bricks on screen. 
 * In Handle mode you are getting a handle to select an element.
 
-[outline view]
+![outline view](https://github.com/brixioapp/doc/blob/master/img/brix_tut_09.gif)
+
 
 ---
