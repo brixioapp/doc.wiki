@@ -14,4 +14,4 @@
 * [Tl;dr](https://github.com/brixioapp/doc/wiki/tl;dr-tutorial)
 * [Changelog](https://github.com/brixioapp/doc/wiki/changelog)
 * [User Voice](https://brixio.uservoice.com)
-* [Style="" VS CSS](https://github.com/brixioapp/doc/wiki/css)
+* [Style vs CSS](https://github.com/brixioapp/doc/wiki/css)
