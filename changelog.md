@@ -1,3 +1,7 @@
+1.8.1
+* customizer.io improvements
+
+
 1.8
 * api improvements
 * customizer
