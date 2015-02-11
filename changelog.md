@@ -1,4 +1,6 @@
 1.8.1
+* profile: better save parameter
+* profile: new image parameter
 * customizer.io improvements
 
 
