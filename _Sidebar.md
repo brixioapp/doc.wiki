@@ -11,5 +11,6 @@
 
 ***
 * [FAQ](https://github.com/brixioapp/doc/wiki/faq)
-* [tl;dr](https://github.com/brixioapp/doc/wiki/tl;dr-tutorial)
-* [changelog](https://github.com/brixioapp/doc/wiki/changelog)
+* [Tl;dr](https://github.com/brixioapp/doc/wiki/tl;dr-tutorial)
+* [Changelog](https://github.com/brixioapp/doc/wiki/changelog)
+* [User Voice](https://brixio.uservoice.com)
