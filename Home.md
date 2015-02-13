@@ -30,7 +30,7 @@
 
 ---
 * [Development 101](https://github.com/brixioapp/doc/wiki/Development-101)
-* Common tasks
+* [Common tasks](https://github.com/brixioapp/doc/wiki/Common-tasks)
 * Web Bricks, Sections
 * Team Work
 * Download & Deploy

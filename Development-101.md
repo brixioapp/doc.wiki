@@ -39,14 +39,6 @@ Try to add some other elements by yourself. Do not worry about mistakes. On top 
 
 _Customize "hello world" project_
 
-
----
-
-######Live view
-
-Click **“Live view”** on top bar to see results. New browser window opens, you can resize it to see responsiveness of content. If you keep “Live view” window open, all changes applied to document in design mode are instantly reflected in live view window.
-
-
 ######Element action icons
 
 Click on any element on the page to select it. Blue border shows up, to indicate currently selected element. Next to the border of selected element, there are some action icons. You can add a comment to element (teamwork feature), clone and delete element, finally insert some text (with or without html markup) into element.
@@ -63,13 +55,13 @@ Click on the element and drag it to new position. While dragging over another el
 
 ![move element](https://github.com/brixioapp/doc/blob/master/img/brix_tut_08.gif)
 ---
-######Outline view, Handle mode
+###### Outline view, Handle mode
 
 For use with elements invisible by default or hard to grab.
-* Outline view displays frames and additional space around all bricks on screen. 
+* Outline view displays frames and additional space around all bricks on screen.
 * In Handle mode you are getting a handle to select an element.
+x
 
 ![outline view](https://github.com/brixioapp/doc/blob/master/img/brix_tut_09.gif)
-
 
 ---
