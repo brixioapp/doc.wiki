@@ -4,6 +4,8 @@ Click **“Live view”** on top bar to see results. New browser window opens, y
 
 ###### Responsive design testing tools
 
+Responsive website adjust its layout to different screen sizes by application of CSS rules with media queries.
+
 Viewport resizer is a tool to test your project responsiveness. You can switch between:
 * smartphone portrait
 * smartphone landscape

@@ -8,7 +8,7 @@
 * [Bootstrap](https://github.com/brixioapp/doc/wiki/Bootstrap)
   * [Considerations](https://github.com/brixioapp/doc/wiki/Bootstrap#bootstrap-considerations)
   * [Grid](https://github.com/brixioapp/doc/wiki/Bootstrap#bootstrap-fluid-grid-system)
-* [What is a brick](https://github.com/brixioapp/doc/wiki/Bootstrap#what-is-a-brick)
+* [What is a brick](https://github.com/brixioapp/doc/wiki/Sections)
 
 ---
 * [Panel](https://github.com/brixioapp/doc/wiki/Panel)
@@ -31,10 +31,15 @@
 ---
 * [Development 101](https://github.com/brixioapp/doc/wiki/Development-101)
 * [Common tasks](https://github.com/brixioapp/doc/wiki/Common-tasks)
-* Web Bricks, Sections
+* [Web Bricks, Sections](https://github.com/brixioapp/doc/wiki/Sections)
 * Team Work
 * Download & Deploy
 
 ---
+* [Templates](https://github.com/brixioapp/doc/wiki/Templates)
 * Brixio Bot
 * brix.io customizer
+
+---
+* [FAQ](https://github.com/brixioapp/doc/wiki/faq)
+* [Troubleshooting](https://github.com/brixioapp/doc/wiki/Troubleshooting)

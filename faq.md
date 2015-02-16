@@ -9,7 +9,7 @@ Add class to html element, click on class name (displayed in element properties)
 Yes, just add your bricks to the project (saved in .dat and xml file).
 
 ######Css file change.
-Check for same-name.less file. Brix compile less files and overwrite same-name.css files (in the same directory).
+Check for same-name.less file. Brix.io compile less files and overwrite same-name.css files (in the same directory).
 
 ######Brick and CSS
 https://github.com/brixioapp/doc/wiki/Brick-and-CSS
@@ -34,10 +34,3 @@ First select files, then click Copy. Now you can Move files.
 
 ######data-mbcode_readonly="true"?
 Readonly describe place as read only - editor will not allow to put bricks inside.
-
-####Troubleshooting
-
-######Css or script not loaded?
-* Firefox: click shield (on the left of address bar) and disable protection for brix
-* Chrome: click shield (on the right of address bar) and disable protection for brix﻿
-* All (preferred method): Change absolute ﻿Src parameter from http://... to https://...
