@@ -11,6 +11,20 @@
 * [What is a brick](https://github.com/brixioapp/doc/wiki/Sections)
 
 ---
+* [Development 101](https://github.com/brixioapp/doc/wiki/Development-101)
+* [Common tasks](https://github.com/brixioapp/doc/wiki/Common-tasks)
+* [Web Bricks, Sections](https://github.com/brixioapp/doc/wiki/Sections)
+* Team Work
+* Download & Deploy
+
+---
+* [Project setup](https://github.com/brixioapp/doc/wiki/Project)
+  * [New project](https://github.com/brixioapp/doc/wiki/Project#new-project)
+  * [Project upload](https://github.com/brixioapp/doc/wiki/Project#project-upload)
+* [Editor layout](https://github.com/brixioapp/doc/wiki/Editor)
+* [Shortcuts](https://github.com/brixioapp/doc/wiki/Shortcuts)
+
+---
 * [Panel](https://github.com/brixioapp/doc/wiki/Panel)
   * [Login](https://github.com/brixioapp/doc/wiki/Panel#login)
   * [Projects](https://github.com/brixioapp/doc/wiki/Panel#projects)
@@ -22,23 +36,9 @@
   * [Logout](https://github.com/brixioapp/doc/wiki/Panel#logout)
 
 ---
-* [Project setup](https://github.com/brixioapp/doc/wiki/Project)
-  * [New project](https://github.com/brixioapp/doc/wiki/Project#new-project)
-  * [Project upload](https://github.com/brixioapp/doc/wiki/Project#project-upload)
-* [Editor layout](https://github.com/brixioapp/doc/wiki/Editor)
-* [Shortcuts](https://github.com/brixioapp/doc/wiki/Shortcuts)
-
----
-* [Development 101](https://github.com/brixioapp/doc/wiki/Development-101)
-* [Common tasks](https://github.com/brixioapp/doc/wiki/Common-tasks)
-* [Web Bricks, Sections](https://github.com/brixioapp/doc/wiki/Sections)
-* Team Work
-* Download & Deploy
-
----
 * [Templates](https://github.com/brixioapp/doc/wiki/Templates)
 * Brixio Bot
-* brix.io customizer
+* [Cloud template customizer.io](https://github.com/brixioapp/doc/wiki/Customizer)
 
 ---
 * [FAQ](https://github.com/brixioapp/doc/wiki/faq)
