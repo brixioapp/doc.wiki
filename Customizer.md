@@ -1,8 +1,8 @@
-#### Introducing [customizer.io](https://customizer.io) platform to creators/authors of Bootstrap html templates.
+#### Introducing [customizer.io](http://customizer.io) platform to creators/authors of Bootstrap html templates.
 
-> Your customers need a useful editor to customise your templates. Now you can supply the most appropriate tool: [customizer.io](https://customizer.io)
+> Your customers need a useful editor to customise your templates. Now you can supply the most appropriate tool: [customizer.io](http://customizer.io)
 
-To take advantage of customizer.io you need to follow a few simple steps:
+To take advantage of [customizer.io](http://customizer.io) you need to follow a few simple steps:
 * think about all parts of template (html element, css class) that should be available to user for edit
 * create xml profile for your template (you can use Generator or any text editor)
 * make sure it works as expected
@@ -14,7 +14,7 @@ To take advantage of customizer.io you need to follow a few simple steps:
 
 Do not forget to include _brix-profile.xml_ in zip archive of your template.
 
-Make over your template description with the information that there's an easy modification with [customizer.io](https://customizer.io). You can either use the links (pictures or text) from this site.
+Make over your template description with the information that there's an easy modification with [customizer.io](http://customizer.io). You can either use the links (pictures or text) from this site.
 
 > ![https://app.brix.io/customizer/try.png](https://app.brix.io/customizer/try.png)
 ``````html
