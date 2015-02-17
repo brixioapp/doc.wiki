@@ -38,7 +38,7 @@
 ---
 * [Templates](https://github.com/brixioapp/doc/wiki/Templates)
 * Brixio Bot
-* [Cloud template customizer.io](https://github.com/brixioapp/doc/wiki/Customizer)
+* [Customizer.io](https://github.com/brixioapp/doc/wiki/Customizer)
 
 ---
 * [FAQ](https://github.com/brixioapp/doc/wiki/faq)
