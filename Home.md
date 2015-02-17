@@ -1,5 +1,5 @@
 # brix.io wiki 
-<sub>(work in progress)</sub>
+<sub>(brix.io wiki - work in progress)</sub>
 
 >[brix.io](http://brix.io/) is a Bootstrap Builder to design, create and edit responsive websites and user interface. A cloud-based service for front-end developers, web developers and designers.
 
