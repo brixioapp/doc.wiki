@@ -19,3 +19,8 @@ If you design for flexibility, use the viewport meta tag in your \<head\>. It se
 ````html
 <meta name="viewport" content="initial-scale=1">
 ````
+
+---
+###### Play and Pause / Prevent and Handle
+
+Using Pause Mode (default) all scripts are off. In this mode, you can click "+" (top menu) to expand all hidden areas and "-" (element frame) to hide element again. In Play Mode all scripts are on and you have two additional options: Prevent and Handle. You can toggle between Play and Pause with pause and play button below work area.
