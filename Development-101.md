@@ -59,7 +59,7 @@ Click on the element and drag it to new position. While dragging over another el
 
 For use with elements invisible by default or hard to grab.
 * Outline view displays frames and additional space around all bricks on screen.
-* In Handle mode you are getting an additional handle space to select an element. It works in Design view: play/debug mode.
+* In Handle mode you are getting an additional handle grab space for parent element. It works in Design view: play/debug mode.
 
 ![outline view](https://github.com/brixioapp/doc/blob/master/img/brix_tut_09.gif)
 
