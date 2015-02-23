@@ -83,7 +83,8 @@ For html elements you can indicate a specific file here or skip “file” entir
   * author – visible author’s name
   * portfolio - link to author’s portfolio
 
-  ######  **brix-profile.xml** file example:
+***
+######  **brix-profile.xml** file example:
 ````xml
 <profile>
   <properties>
