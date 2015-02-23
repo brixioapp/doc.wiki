@@ -1,24 +1,25 @@
 ### Brixio Bot
 
-Brixio Bot helps to edit a template for casual users or novices. It finds all elements to modify. Just click on intuitive names on the list, like Background Color, Text Size, Logo, etc...
+>Brixio Bot helps casual users to edit a template. It finds all elements to modify. Just click on intuitive names on the list, like Background Color, Text Size, Logo, etc...
 
-### Template Authors
+![screen]()
+
+#### Section for Template Authors
 
 Brixio Bot helps a customer to find html elements and css definition by clicking Brixio Bot menu option. Now, with one simple step you can add Brixio Bot support to your template.
-Brioxio Bot help looks like this:<screen>
 
-##### How to use Brixio Bot?
+##### How to use Brixio Bot
 Place one simple xml file in the root directory of your project - this is the program for our bot. No other changes are needed. Don’t worry, you can tune (or add) the bot program file inside brix.io editor.
 
 ##### Promote your template
-Let us know about Brixio Bot program file included in your project, so we can add link to your template to brix.io and bot.brix.io websites.
+Let us know about Brixio Bot program file included in your project, so we can add link to your template to brix.io website.
 
 ##### Configuration file
-The .xml file includes all the entries regarding template elements, actions you can perform on them and information about the author.
+The .xml file includes all the entries regarding template elements, actions you can perform and information about the author.
 
 After preparing the file and launching the editor:
-- Brixio Bot menu appears with the elements,
-- editing is limited to the described action,
+- Brixio Bot menu appears with the elements
+- editing is limited to the described action
 
 Properties
 Template property may be a fragment of html code (section) or a style definition in css file. Property is defined in the file as:
