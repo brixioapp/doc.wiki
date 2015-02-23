@@ -1,9 +1,9 @@
-# brix.io wiki 
+# brix.io wiki
 <sub>(brix.io wiki - work in progress)</sub>
 
 >[brix.io](http://brix.io/) is a Bootstrap Builder to design, create and edit responsive websites and user interface. A cloud-based service for front-end developers, web developers and designers.
 
-######Table of contents 
+######Table of contents
 * [Overview](https://github.com/brixioapp/doc/wiki/Overview)
 * [Requirements](https://github.com/brixioapp/doc/wiki/Requirements)
 * [Bootstrap](https://github.com/brixioapp/doc/wiki/Bootstrap)
@@ -38,7 +38,7 @@
 
 ---
 * [Templates](https://github.com/brixioapp/doc/wiki/Templates)
-* Brixio Bot
+* [Brixio Bot](https://github.com/brixioapp/doc/wiki/Brixiobot)
 * [Customizer.io](https://github.com/brixioapp/doc/wiki/Customizer)
 
 ---
