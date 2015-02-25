@@ -9,7 +9,7 @@
 
 #### Guide for Template Authors
 
-Brixio Bot helps a customer to find html elements and css definition by clicking Brixio Bot menu option. Now, with one simple step you can add Brixio Bot support to your template.
+Brixio Bot provides a guidance for customers to find html elements and css definition by clicking Brixio Bot menu option. Now, with one simple step you can add Brixio Bot support to your template.
 
 ##### How to use Brixio Bot
 Place one simple xml file in the root directory of your project - this is the program for our bot. No other changes are needed. Don’t worry, you can tune (or add) the bot program file inside brix.io editor.
