@@ -1,12 +1,13 @@
-### Brixio Bot
+### Brix.io Bot
 
 >Brixio Bot helps casual users to edit a template. It finds all elements to modify. Just click on intuitive names on the list, like Background Color, Text Size, Logo, etc...
+<br><br>
 
-![screen]()
+![brix.io Bot](https://github.com/brixioapp/doc/blob/master/img/brix_bot_01.gif)
 
 ---
 
-#### Section for Template Authors
+#### Guide for Template Authors
 
 Brixio Bot helps a customer to find html elements and css definition by clicking Brixio Bot menu option. Now, with one simple step you can add Brixio Bot support to your template.
 
