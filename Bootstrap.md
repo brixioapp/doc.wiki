@@ -15,7 +15,7 @@ To create Bootstrap based websites you need to follow some basic rules:
     </head>
 </html>
 ````
-viewport sets the width of the page (depends on the device) and initial zoom
+<sup>viewport sets the width of the page (depends on the device) and initial zoom</sup>
 * to wrap site contents add containing element - there are two container classes:
   * .container provides a responsive fixed width container
   * .container-fluid provides a full width container (spans the entire width of the viewport)
@@ -49,8 +49,8 @@ You can add an offset to the column. It is a left margin applied to a column to 
 Set push and pull modifier classes to add positioning to the columns.
 
 <sub>See also:</sub>
-* <sub>http://getbootstrap.com/css/#grid</sub>
-* <sub>http://www.helloerik.com/the-subtle-magic-behind-why-the-bootstrap-3-grid-works</sub>
+* <sup>http://getbootstrap.com/css/#grid</sup>
+* <sup>http://www.helloerik.com/the-subtle-magic-behind-why-the-bootstrap-3-grid-works</sup>
 
 
 ---
