@@ -3,7 +3,7 @@
 > Your customers need a useful editor to customise your templates. Now you can supply the most appropriate tool: [customizer.io](http://customizer.io)
 
 To take advantage of [customizer.io](http://customizer.io) you need to follow a few simple steps:
-* think about all parts of template (html element, css class) that should be available to user for edit
+* think about all parts of template (html element, css class) that should be available to user for edit <sub>(see also: [brix.io bot](https://github.com/brixioapp/doc/wiki/Brixiobot))</sub>
 * create xml profile for your template (you can use Generator or any text editor)
 * make sure it works as expected
   * upload your project
