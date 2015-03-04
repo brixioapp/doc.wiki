@@ -24,6 +24,7 @@
   * [Project upload](https://github.com/brixioapp/doc/wiki/Project#project-upload)
 * [Editor layout](https://github.com/brixioapp/doc/wiki/Editor)
 * [Shortcuts](https://github.com/brixioapp/doc/wiki/Shortcuts)
+* [Files](https://github.com/brixioapp/doc/wiki/Files)
 
 ---
 * [Panel](https://github.com/brixioapp/doc/wiki/Panel)
