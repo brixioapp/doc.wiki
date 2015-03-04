@@ -8,7 +8,7 @@
 * [Shortcuts](https://github.com/brixioapp/doc/wiki/Shortcuts)
 * [Development 101](https://github.com/brixioapp/doc/wiki/Development-101)
 * [Common tasks](https://github.com/brixioapp/doc/wiki/Common-tasks)
-
+* [Files](https://github.com/brixioapp/doc/wiki/Files)
 
 ***
 * [FAQ](https://github.com/brixioapp/doc/wiki/faq)
