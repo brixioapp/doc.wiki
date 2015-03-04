@@ -32,11 +32,17 @@ Items displayed in tree view are files and directories (aka folders),
 
 Please note, that html files are hidden in tree view by default, but you can toggle visibility of html files.
 
+
 ######Click
+To select a file or directory, click on its name.
+   * You can select/deselect multiple items by Shift- or Cmd/Ctrl- clicking them.
+
+
+######Double-click
 To open a file, double click on its name.
    * Open selected file in editor (html, css, less, js, xml, txt) or download file (jpg, png, gif, zip, etc...) or extract zip archive in current directory.
    * If a directory contains any item within, you can double click on its name (or click the plus sign left to the directory name) to see any items stored within that directory.
-   * You can select/deselect multiple items by Shift- or Cmd/Ctrl- clicking them.
+
 
 ######Context menu (pop-up menu)
 Right click on item to open context menu. Available actions:
