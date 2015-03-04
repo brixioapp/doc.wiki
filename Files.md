@@ -113,9 +113,13 @@ Files tree view may be also used for selecting "img src" and "background-image".
 #####File names
 - Within a single directory, filenames must be unique. It also applies for directories.
 - Some file systems prohibit particular characters from appearing in filenames:
-        \ / : * ? " < > |
+````
+\ / : * ? " < > |
+````
 - File and folder names are not permitted to begin with a dot ".":
-        .
+````
+.
+````
 
 
 - Cross-platform filename best practices and conventions:
