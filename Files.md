@@ -94,7 +94,7 @@ Right click on item to open context menu. Available actions:
 - Refresh files
   * reloads all files
 
-######Upload
+#####Upload
 
 - to upload files or zip archives into current directory
 
