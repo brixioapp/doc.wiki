@@ -8,7 +8,7 @@ File Manager helps you navigate and browse all of the files and directories on y
 
 Files are displayed on left sidebar (shortcut: alt+5).
 
-Files view consists of three areas: Screens, Files and Upload:
+Files view comprises three areas: Screens, Files and Upload:
 
 ---
 
