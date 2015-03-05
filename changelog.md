@@ -1,3 +1,13 @@
+1.10 beta
+* icon properties window
+* new File Manager
+
+
+1.9
+* brick properties window
+* image properties window
+
+
 1.8.1
 * profile: better save parameter
 * profile: new image parameter
