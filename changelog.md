@@ -1,4 +1,5 @@
 1.10 beta
+* row properties window
 * icon properties window
 * new File Manager
 
