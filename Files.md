@@ -96,7 +96,7 @@ Right click on item to open context menu. Available actions:
 
 #####Upload
 
-- to upload files or zip archives into current directory
+- click to upload files or zip archives into current directory
 
 ---
 
@@ -107,7 +107,7 @@ Files tree view may be also used for selecting "img src" and "background-image".
 
 #####Download
 <sub>shortcut ctrl+d</sub>
-- to create and download full zip archive of a project
+- click to create and download full zip archive of a project
 
 ---
 #####File names
