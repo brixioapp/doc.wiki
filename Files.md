@@ -28,9 +28,9 @@ All other files (styles, images, scripts etc...) are located in Files tree view.
 ---
 
 #####Files
-Items displayed in tree view are files and directories (aka folders),
+Items displayed in tree view represent files and directories (aka folders),
 
-Please note, that html files are hidden in tree view by default, but you can toggle visibility of html files.
+Please note, that html files are hidden in tree view by default, but you can toggle visibility of html files by click on "Show in files" icon of Screens toolbar .
 
 
 ######Click
