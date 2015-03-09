@@ -64,4 +64,4 @@ body {
 ````
 
 - CSS code with _background-image_ for ````<body>````element, like in sample above, is added to your default css file __only__ if you have an element selector already defined in your css file. (````body {}```` in this case. The same applies for  ````#id```` or ````.class````).
-- Otherwise auto-style.css is added to main directory with proper selector and properties.
+- Otherwise style-auto.css is added to main directory with proper selector and properties.
