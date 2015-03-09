@@ -15,8 +15,9 @@
 * [Development 101](https://github.com/brixioapp/doc/wiki/Development-101)
 * [Common tasks](https://github.com/brixioapp/doc/wiki/Common-tasks)
 * [Web Bricks, Sections](https://github.com/brixioapp/doc/wiki/Sections)
-* Team Work
-* Download & Deploy
+* [Properties](https://github.com/brixioapp/doc/wiki/Properties)
+  * [Images](https://github.com/brixioapp/doc/wiki/Images)
+  * [Icons](https://github.com/brixioapp/doc/wiki/Icons)
 
 ---
 * [Project setup](https://github.com/brixioapp/doc/wiki/Project)
@@ -37,6 +38,9 @@
   * [Profile](https://github.com/brixioapp/doc/wiki/Panel#profile)
   * [Logout](https://github.com/brixioapp/doc/wiki/Panel#logout)
 
+---
+* Team Work (tbd)
+* Download & Deploy (tbd)
 ---
 * [Templates](https://github.com/brixioapp/doc/wiki/Templates)
 * [Brixio Bot](https://github.com/brixioapp/doc/wiki/Brixiobot)
