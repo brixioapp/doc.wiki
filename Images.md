@@ -34,6 +34,9 @@ Images are placed in assets/img directory (if exists), or current directory (sel
   - click on button with _dot circle_ icon, next to the src field: file manager opens
   - double click on image file in file manager
 
+Image properties to change in properties window:
+_src, responsive, shape, alt, media_.
+
 ---
 ######To set or change background image:
 - select element to modify
