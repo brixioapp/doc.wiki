@@ -41,6 +41,7 @@
 ---
 * Team Work (tbd)
 * Download & Deploy (tbd)
+
 ---
 * [Templates](https://github.com/brixioapp/doc/wiki/Templates)
 * [Brixio Bot](https://github.com/brixioapp/doc/wiki/Brixiobot)
