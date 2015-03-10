@@ -1,13 +1,13 @@
 #####Login
 
+Not registered? Register first. Go [here](https://github.com/brixioapp/doc/wiki/Requirements#free-registration).
+
 1. Open your web browser.
 2. Go to [brix.io](http://brix.io). On top menu click “Sign in”
 3. Type in your e-mail address and password.
 4. Click on “Log in” button.
 
 After successful login you are redirected to Panel.
-
-[Not registered?](https://github.com/brixioapp/doc/wiki/Requirements#free-registration)
 
 [toc](https://github.com/brixioapp/doc/wiki)
 
