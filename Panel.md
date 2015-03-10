@@ -7,6 +7,8 @@
 
 After successful login you are redirected to Panel.
 
+[Not registered?](https://github.com/brixioapp/doc/wiki/Requirements#free-registration)
+
 [toc](https://github.com/brixioapp/doc/wiki)
 
 ---
