@@ -21,7 +21,7 @@ brix.io Panel is a dashboard where you can manage:
 
 ---
 #####Projects
-After signup and activating account you can create first project:
+After signup and successful account activation you can create first project:
   * type in the project name
   * select blank page or one of basic themes
   * click “Create project” or “Create & go to project”  
