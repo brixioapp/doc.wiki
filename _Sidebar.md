@@ -7,6 +7,9 @@
 * [Project setup](https://github.com/brixioapp/doc/wiki/Project)
 * [Editor layout](https://github.com/brixioapp/doc/wiki/Editor)
 * [Shortcuts](https://github.com/brixioapp/doc/wiki/Shortcuts)
+
+---
+* [Create New Project](https://github.com/brixioapp/doc/wiki/Panel#login)
 * [Development 101](https://github.com/brixioapp/doc/wiki/Development-101)
 * [Common tasks](https://github.com/brixioapp/doc/wiki/Common-tasks)
 * [Files](https://github.com/brixioapp/doc/wiki/Files)
