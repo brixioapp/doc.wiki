@@ -6,6 +6,7 @@
 ######Table of contents
 * [Overview](https://github.com/brixioapp/doc/wiki/Overview)
 * [Requirements](https://github.com/brixioapp/doc/wiki/Requirements)
+* [**Free registration**](https://github.com/brixioapp/doc/wiki/Requirements#free-registration)
 * [Bootstrap](https://github.com/brixioapp/doc/wiki/Bootstrap)
   * [Considerations](https://github.com/brixioapp/doc/wiki/Bootstrap#bootstrap-considerations)
   * [Grid](https://github.com/brixioapp/doc/wiki/Bootstrap#bootstrap-fluid-grid-system)
