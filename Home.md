@@ -13,6 +13,7 @@
 * [What is a brick](https://github.com/brixioapp/doc/wiki/Sections)
 
 ---
+* [Create New Project](https://github.com/brixioapp/doc/wiki/Panel#login)
 * [Development 101](https://github.com/brixioapp/doc/wiki/Development-101)
 * [Common tasks](https://github.com/brixioapp/doc/wiki/Common-tasks)
 * [Web Bricks, Sections](https://github.com/brixioapp/doc/wiki/Sections)
