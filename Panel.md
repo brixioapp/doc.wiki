@@ -92,6 +92,7 @@ New user receives an e-mail with your invitation to accept (and activation link 
 #####Subscription plans
 
 brix.io offers:
+  * Free trial - limited to 14 days. Downloads for a small fee. Available switch to subscription plans:
   * Personal plan - best for single project, valid 30 days, charged one time only
   * Professional plan - monthly subscription for freelancers, up to 2 users and 5 active projects
   * Enterprise plan - monthly subscription for enterprise projects, unlimited
