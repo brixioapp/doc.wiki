@@ -25,4 +25,4 @@ Your account has been successfully activated.
 ![brix.io login](https://github.com/brixioapp/doc/blob/master/img/brix_030_login.png)  
 
 ###Welcome aboard!
-Now you can login to brix.io and create your very first project.
+Now you can login to brix.io and create your very [first project](https://github.com/brixioapp/doc/wiki/Panel#projects).
