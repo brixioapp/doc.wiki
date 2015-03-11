@@ -41,8 +41,8 @@
   * [Logout](https://github.com/brixioapp/doc/wiki/Panel#logout)
 
 ---
-* [Team Work] (https://github.com/brixioapp/doc/wiki/Team)
-* Download & Deploy (tbd)
+* [Team Work](https://github.com/brixioapp/doc/wiki/Team)
+* [Download & Deploy](https://github.com/brixioapp/doc/wiki/Download)
 
 ---
 * [Templates](https://github.com/brixioapp/doc/wiki/Templates)
