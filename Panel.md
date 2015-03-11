@@ -92,14 +92,14 @@ New user receives an e-mail with your invitation to accept (and activation link 
 #####Subscription plans
 
 brix.io offers:
-  * Free trial - limited to 14 days. Downloads for a small fee. Available switch to subscription plans:
-  * Personal plan - best for single project, valid 30 days, charged one time only
+  * Free trial - limited to 14 days. Downloads for a small fee within 30 days. Available switch to subscription plans:
+  * Personal plan - best for one project at a time. Charged monthly.
   * Professional plan - monthly subscription for freelancers, up to 2 users and 5 active projects
   * Enterprise plan - monthly subscription for enterprise projects, unlimited
 
 You can switch your subscription plan once a month.
 
-All plans are subject to change. For current plans go to http://brix.io/pricing.html
+All plans are subject to change. For current plans go to [http://brix.io/pricing.html](http://brix.io/pricing.html)
 
 #####Payments
 This section allows you to verify your current plan, next charge date, billing info, payment method and payments history.
