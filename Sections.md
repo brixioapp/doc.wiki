@@ -26,4 +26,4 @@ Your bricks are stored in left sidebar "Sections" panel.
 - Click on a cog icon above brick to update or remove a Section.
 
 ---
-see also [Brick and CSS](https://github.com/brixioapp/doc/wiki/Brick-and-CSS)
+see also: [Brick and CSS](https://github.com/brixioapp/doc/wiki/Brick-and-CSS)
