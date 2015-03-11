@@ -10,7 +10,7 @@ Brick is a piece of html code with some rules of its behaviour. You do not need 
 ###### Add Section
 
 - Select desired element on design work area of the editor. 
-- Click "Add Section" on properties left sidebar.
+- Click "Add Section" button on properties' left sidebar.
 - Modal window opens with code snippet preview.
 - Type in a name for the brick.
 - Select share option (don't share / share as public).
