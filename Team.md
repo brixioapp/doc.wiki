@@ -1,8 +1,8 @@
 #####Team work
 <sub>work in progress</sub>
 
-- share online preview
-- comments for project and elements
+- share online preview, get feedback
+- comments for project, inline comments for elements - as easy as chat
 - real-time collaboration on design and edit
 
 
