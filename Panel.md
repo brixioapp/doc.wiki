@@ -101,6 +101,8 @@ You can switch your subscription plan once a month.
 
 All plans are subject to change. For current plans go to [http://brix.io/pricing.html](http://brix.io/pricing.html)
 
+See also: [Free registration](https://github.com/brixioapp/doc/wiki/Requirements#free-registration) - no credit card required.
+
 #####Payments
 This section allows you to verify your current plan, next charge date, billing info, payment method and payments history.
 
