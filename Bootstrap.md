@@ -1,6 +1,6 @@
 <h5>Bootstrap <small>considerations</small></h5>
 
-Main goal of [brix.io](http://brix.io) editor is to let users create html5 webpages without necessity of html hand coding. Most tasks can be accomplished by drag&drop of ready to use Bootstrap components (web bricks). We picked up Twitter Bootstrap as a base, but you are not limited to Bootstrap. You can create your own library of reusable components (web bricks, sections).
+Main goal of [brix.io](http://brix.io) editor is to let users create html5 webpages without necessity of html hand coding. Most tasks can be accomplished by drag&drop of ready to use Bootstrap components (web bricks). We picked up Twitter Bootstrap as a base, but you are not limited to Bootstrap. You can create your own library of reusable components [web bricks, sections](https://github.com/brixioapp/doc/wiki/Sections).
 
 Twitter Bootstrap is the most popular HTML, CSS, and JavaScript front-end framework for developing responsive, mobile-first web sites. All you need to use Bootstrap is to download from http://getbootstrap.com or include from a CDN along with jQuery.
 
@@ -19,7 +19,7 @@ To create Bootstrap based websites you need to follow some basic rules:
 * to wrap site contents add containing element - there are two container classes:
   * .container provides a responsive fixed width container
   * .container-fluid provides a full width container (spans the entire width of the viewport)
-  * do not put a container inside another container
+* do not put a container inside another container
 
 Brix.io takes care about this settings for you!
 
