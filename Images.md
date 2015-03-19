@@ -37,6 +37,9 @@ Images are placed in assets/img directory (if exists), or current directory (sel
 Image properties to change in properties window:
 _src, responsive, shape, alt, media_.
 
+
+![Image properties window](https://github.com/brixioapp/doc/blob/master/img/brix_img_01.gif)
+
 ---
 ######To set or change background image:
 - select element to modify
