@@ -8,6 +8,10 @@ File Manager helps you navigate and browse all of the files and directories on y
 
 Files are displayed on left sidebar (shortcut: alt+5).
 
+
+![File Manager](https://github.com/brixioapp/doc/blob/master/img/brix_fm_01.gif)
+
+
 Files view comprises three areas: Screens, Files and Upload:
 
 ---
