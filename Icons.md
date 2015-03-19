@@ -11,3 +11,7 @@ _For performance reasons, all icons require a base class and individual icon cla
 ---
 
 You can select the desired icon from properties window, or set its name in class property (left sidebar properties main section).
+
+![Icon properties window](https://github.com/brixioapp/doc/blob/master/img/brix_icon_01.gif)
+
+---
