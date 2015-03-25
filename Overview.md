@@ -4,7 +4,7 @@
 _**Brix.io** - a cloud-based service for front-end developers, web developers and designers to create responsive websites and user interfaces based on Bootstrap framework. Brix.io helps you to make them better, faster and easier than ever before. All the projects can be mastered by you and your team._
 
 ##Why responsive
-Websites are no longer just viewed on a desktop anymore. It's out there on a wide range of devices and users on these different devices all have different needs and intentions. Responsive website design can meet the needs of those different users.
+Websites are no longer just viewed on a desktop anymore. It's out there on a wide range of devices and users. Responsive website design has many advantages and can meet different needs of those users and their intensions.
 
 ##Why brix.io
 * incorporates 200+ ready to use Bootstrap components
