@@ -20,11 +20,12 @@ Brick properties list opens in __properties window__ and __left sidebar__.
 
 ###### Properties window
 
-Most important properties are displayed in properties window. List of them relies on style of selected element.
+Most important properties are displayed in properties window. List of them relies on selected element type.
 
-You can collapse and expand properties window if necessary,  move it to any convenient place on the screen and scroll its content.
-
-To hide properties window, click on ````body```` element in breadcrumbs.
+You can:
+- drag it to any convenient place on the screen and scroll its content
+- close it by click X on properties window title bar or click on ````body```` element in breadcrumbs
+- open it again by click on element
 
 <sub>see also:</sub>
 - [Images](https://github.com/brixioapp/doc/wiki/Images)
@@ -48,10 +49,11 @@ Exact list of props depends on specified element, nevertheless here you can find
   - color related properties
   - font related properties
   - margin related properties
+  - width and height
   - etc...
 
 
-- Common properties section (collapsible):
+- Other properties section (collapsible):
   - text related props
   - alignment related props
   - visibility related props
