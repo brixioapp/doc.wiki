@@ -20,9 +20,11 @@ Brick properties list opens in __properties window__ and __left sidebar__.
 
 ###### Properties window
 
-Most important properties are displayed in properties window. List of them relies on selected element type.
+List of properties displayed in properties window relies on selected element type. There are:
+- Most important properties 
+- Text alignment 
 
-You can:
+For your convenience you can also:
 - drag it to any convenient place on the screen and scroll its content
 - close it by click X on properties window title bar or click on ````body```` element in breadcrumbs
 - open it again by click on element
@@ -55,6 +57,5 @@ Exact list of props depends on specified element, nevertheless here you can find
 
 - Other properties section (collapsible):
   - text related props
-  - alignment related props
   - visibility related props
   - etc...
