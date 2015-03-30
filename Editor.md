@@ -11,11 +11,9 @@ Editor screen consists of following areas - top menu, left sidebar and document 
     * undo / redo
   * app high level functions
     * home - redirects to panel
-    * rate app - let us know about your experience with brix.io
     * live test - live preview window
-    * share this project (facebook, twitter, linkedin)
-    * save file - if you turned off autosave
     * download project - zips and downloads whole project to local storage
+    * share this project link (facebook, twitter, linkedin)
     * toggle fullscreen
     * settings - change and save your brix app preferences
     * help
