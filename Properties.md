@@ -20,6 +20,8 @@ Brick properties list opens in __properties window__ and __left sidebar__.
 
 ###### Properties window
 
+To open properties window select an element and click blue cog icon.
+
 List of properties displayed in properties window relies on selected element type. There are:
 - Most important properties 
 - Text alignment 
@@ -27,7 +29,7 @@ List of properties displayed in properties window relies on selected element typ
 For your convenience you can also:
 - drag it to any convenient place on the screen and scroll its content
 - close it by click X on properties window title bar or click on ````body```` element in breadcrumbs
-- open it again by click on element
+- click twice on element to open / close properties window
 
 <sub>see also:</sub>
 - [Images](https://github.com/brixioapp/doc/wiki/Images)
