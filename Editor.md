@@ -22,6 +22,7 @@ Editor screen consists of following areas - top menu, left sidebar and document 
 * **left sidebar** with with convenient access to controls, properties and tools
     * favorites - user selected set of bricks, common for all user projects
     * bricks - all bootstrap components and html5 elements for drag & drop
+    * sections - your custom sections go here
     * brick properties - settings for current brick / html5 element
     * page properties - style switcher / brixio bot navigator
     * file manager - quick access to all html screens and full blown d&d file manager with cut, copy, paste, move, delete, rename, duplicate, new file, new directory,  and upload capability
