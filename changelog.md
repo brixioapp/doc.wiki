@@ -1,13 +1,17 @@
+1.11
+* properties window open/close
+* UX improvements
+* UI cleaning
+* redundant bootstrap bricks removed
+
 1.10 beta
 * row properties window
 * icon properties window
 * new File Manager
 
-
 1.9
 * brick properties window
 * image properties window
-
 
 1.8.1
 * profile: better save parameter
