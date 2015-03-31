@@ -31,6 +31,9 @@ For your convenience you can also:
 - close it by click X on properties window title bar or click on ````body```` element in breadcrumbs
 - click twice on element to open / close properties window
 
+
+![Properties window](https://github.com/brixioapp/doc/blob/master/img/brix_prop_01.gif)
+
 <sub>see also:</sub>
 - [Images](https://github.com/brixioapp/doc/wiki/Images)
 - [Icons](https://github.com/brixioapp/doc/wiki/Icons)
