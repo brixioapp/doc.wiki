@@ -54,6 +54,15 @@ Click on any element on the page to select it. Blue border shows up, to indicate
 Click on the element and drag it to new position. While dragging over another element, two blue areas shows up - before and after. To settle its new position, drop it before, after or inside that element.
 
 ![move element](https://github.com/brixioapp/doc/blob/master/img/brix_tut_08.gif)
+
+###### Reorder elements
+* grab selected element 
+* drag it to the blue area before another element 
+* drop it there
+
+![reorder containers](https://github.com/brixioapp/doc/blob/master/img/brix_reorder_01.gif)
+
+
 ---
 ###### Outline view, Handle mode
 
