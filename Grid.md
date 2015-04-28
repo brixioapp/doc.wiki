@@ -8,10 +8,8 @@
 5. place a __content__ within a column
 
 ---
-<figure>
+
 ![grid](https://github.com/brixioapp/doc/blob/master/img/brix_resp_grid_01.gif)
-<figcaption>working with grid - container, row, colum</figcaption>
-</figure>
 
 ---
 see also:
