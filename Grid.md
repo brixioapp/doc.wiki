@@ -11,6 +11,11 @@
 
 ![grid](https://github.com/brixioapp/doc/blob/master/img/brix_resp_grid_01.gif)
 
+
+---
+
+<a href="https://raw.githubusercontent.com/brixioapp/doc/master/img/brix_resp_grid_01.gif" target="_blank">open screencast in New Window</a>
+
 ---
 see also:
 * [Bootstrap Grid](https://github.com/brixioapp/doc/wiki/Bootstrap#bootstrap-fluid-grid-system)
