@@ -1,6 +1,6 @@
 #####Grid
 
-######To create responsive grid:
+######To create responsive Bootstrap Grid:
 1. add __container__ to html body
 2. place a __row__ inside a container
 3. place up to 12 __columns__ inside a row
