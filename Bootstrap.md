@@ -51,7 +51,7 @@ Set push and pull modifier classes to add positioning to the columns.
 <sub>See also:</sub>
 * <sup>http://getbootstrap.com/css/#grid</sup>
 * <sup>http://www.helloerik.com/the-subtle-magic-behind-why-the-bootstrap-3-grid-works</sup>
-
+* <sup>http://www.sitepoint.com/understanding-bootstrap-grid-system/</sup>
 
 ---
 
