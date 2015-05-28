@@ -17,7 +17,7 @@ Just wrap your form controls (i.e. .form-group, ````<input>````, ````<textarea>`
 3. adjust size of each column and offset when necessary
 4. inside each column add bootstrap form-group for optimum spacing (or form controls)
 5. you can nest the input-group inside of the form-group
-6. remember to change default form controls ````id````'s according to your needs
+6. remember to change form control default ````id````, ````type````, ````name```` (and so on),  according to your needs
 7. add submit button, etc... 
 
 
