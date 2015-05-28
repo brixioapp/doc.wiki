@@ -1,3 +1,3 @@
 #####Form
 
-######To create multicolumn **form** with Bootstrap Grid:
+######To create multicolumn **form** with Bootstrap grid system:
