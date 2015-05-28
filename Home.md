@@ -22,6 +22,7 @@
   * [Images](https://github.com/brixioapp/doc/wiki/Images)
   * [Icons](https://github.com/brixioapp/doc/wiki/Icons)
   * [Grid](https://github.com/brixioapp/doc/wiki/Grid)
+* [Forms](https://github.com/brixioapp/doc/wiki/Forms)
 
 ---
 * [Project setup](https://github.com/brixioapp/doc/wiki/Project)
