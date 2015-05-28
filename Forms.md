@@ -1,4 +1,4 @@
-#####Form
+#####Forms
 
 Bootstrap provides three types of form layouts:
 
@@ -7,7 +7,10 @@ Bootstrap provides three types of form layouts:
 * Inline form
 
 With Bootstrap grid system you can also create
-* Multicolumn form
+* **Multicolumn form**
+
+######To create multicolumn **form** with Bootstrap Grid:
+Just wrap your form controls (i.e. .form-group, ````<input>````, ````<textarea>````, and ````<select>````) in grid columns.
 
 1. create grid with desired number of rows
 2. add columns
@@ -17,8 +20,6 @@ With Bootstrap grid system you can also create
 6. remember to change default form controls ````id````'s according to your needs
 7. add submit button, etc... 
 
-######To create multicolumn **form** with Bootstrap Grid:
-Just wrap your form controls (i.e. .form-group, ````<input>````, ````<textarea>````, and ````<select>````) in grid columns.
 
 ![grid](https://github.com/brixioapp/doc/blob/master/img/brix_form_01.gif)
 
