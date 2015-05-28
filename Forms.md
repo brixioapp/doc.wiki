@@ -15,7 +15,7 @@ With Bootstrap grid system you can also create
 4. inside each column add bootstrap form-group for optimum spacing (or form controls)
 5. you can nest the input-group inside of the form-group
 6. remember to change default form controls ````id````'s according to your needs
-7. add submit buttons, etc... 
+7. add submit button, etc... 
 
 ######To create multicolumn **form** with Bootstrap Grid:
 Just wrap your form controls (i.e. .form-group, ````<input>````, ````<textarea>````, and ````<select>````) in grid columns.
