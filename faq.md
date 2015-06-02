@@ -32,7 +32,7 @@ Double click image element and select local file.
 ######How to work with files?
 Use File Manager in left sidebar. [Show me.](https://github.com/brixioapp/doc/wiki/Files)
 
-######How to change file or directory name or create copy of an item?
+######How to change file/directory name or create copy of an item?
 Right click on a file in File Manager section. Select desired action.
 
 ######data-mbcode_readonly="true"?
