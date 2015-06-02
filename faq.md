@@ -1,4 +1,10 @@
 #### brix.io FAQ
+
+
+######How to create multi-column forms?
+It's easy. Place your form in a bootstrap grid. [Show me.](https://github.com/brixioapp/doc/wiki/Forms)
+
+
 ######How to change image label?
 Select brick and click Insert Code icon
 
