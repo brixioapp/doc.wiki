@@ -6,7 +6,7 @@ Bootstrap provides three types of form layouts:
 * Horizontal form
 * Inline form
 
-With Bootstrap grid system you can also create
+With Bootstrap grid system you can also create:
 * **Multicolumn form**
 
 ######To create multicolumn **form** with Bootstrap Grid:
