@@ -56,4 +56,5 @@ Set push and pull modifier classes to add positioning to the columns.
 ---
 
 <sub>See also:</sub>
-* <sup>https://github.com/brixioapp/doc/wiki/Grid</sup>
+* <sup>Grid https://github.com/brixioapp/doc/wiki/Grid</sup>
+* <sup>Forms https://github.com/brixioapp/doc/wiki/Forms</sup>
