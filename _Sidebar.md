@@ -2,11 +2,15 @@
 * [Overview](https://github.com/brixioapp/doc/wiki/Overview)
 * [Free registration](https://github.com/brixioapp/doc/wiki/Requirements#free-registration)
 * [Requirements](https://github.com/brixioapp/doc/wiki/Requirements)
-* [Bootstrap](https://github.com/brixioapp/doc/wiki/Bootstrap)
 * [Panel](https://github.com/brixioapp/doc/wiki/Panel)
 * [Project setup](https://github.com/brixioapp/doc/wiki/Project)
 * [Editor layout](https://github.com/brixioapp/doc/wiki/Editor)
 * [Shortcuts](https://github.com/brixioapp/doc/wiki/Shortcuts)
+
+---
+* [Bootstrap](https://github.com/brixioapp/doc/wiki/Bootstrap)
+* [Grid](https://github.com/brixioapp/doc/wiki/Grid)
+* [Forms](https://github.com/brixioapp/doc/wiki/Forms)
 
 ---
 * [Create New Project](https://github.com/brixioapp/doc/wiki/Panel#login)
