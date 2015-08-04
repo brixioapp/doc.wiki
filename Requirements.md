@@ -2,8 +2,9 @@
 User familiarity with basic web concepts, including HTML and CSS.
 
 ###Browser Support
-1. Before developing with brix.io make sure you have installed current version of any modern web browser. Brix.io works best on desktop version of Safari 7+, Chrome 31+, Firefox 31+, IE 9+ (Microsoft Edge is NOT supported yet.)
-2. Stable Internet connection is required
+1. Before developing with brix.io make sure you have installed current version of any modern web browser. Brix.io works best on desktop version of **Safari 7+, Chrome 31+, Firefox 31+, IE 9+** 
+2. Microsoft Edge is NOT supported yet.
+3. Stable Internet connection is required
 
 
 ###Free registration
