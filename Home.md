@@ -1,6 +1,8 @@
 # brix.io wiki
 <sub>(brix.io wiki - work in progress)</sub>
 
+*Chromium ver 44 introduces serious issue with iframe positioning. For a while brix.io works best with Firefox or Safari.*
+
 >[brix.io](http://brix.io/) is a Bootstrap Builder for design, creation and edit of responsive websites and user interface. A cloud-based service for front-end developers, web developers and designers. It means instant access your projects from anywhere.
 
 
